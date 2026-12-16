@@ -1,0 +1,4 @@
+﻿nombre;tipo;rareza;precio;stock;descripcion
+Martillo de guerra;Arma;Común;190;5;Pesado pero contundente.
+Varita de hielo;Varita;Rara;400;2;El tipo Varita no existe en la tabla.
+Antorcha;Herramienta;Común;-3;20;Precio negativo.

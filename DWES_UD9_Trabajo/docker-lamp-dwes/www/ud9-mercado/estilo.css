@@ -1,0 +1,30 @@
+:root { --oro:#b8860b; --fondo:#faf7f0; --borde:#d8cfbf; --texto:#2b2418; --ok:#1a7f37; --ko:#b42318; --info:#1f5fa8; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background: var(--fondo); color: var(--texto); }
+header { display:flex; justify-content:space-between; align-items:center; padding:.8rem 1.5rem; background:#3b2f1e; color:#f3e6c4; }
+header a { color:#f3e6c4; }
+.marca { font-weight:700; font-size:1.2rem; text-decoration:none; }
+nav { display:flex; flex-wrap:wrap; gap:.3rem; padding:.6rem 1.5rem; background:#efe6d2; border-bottom:1px solid var(--borde); }
+nav a { padding:.3rem .7rem; border-radius:6px; text-decoration:none; color:var(--texto); font-size:.9rem; }
+nav a.activo, nav a:hover { background:var(--oro); color:#fff; }
+main { max-width:1050px; margin:1.5rem auto; padding:0 1.5rem; }
+footer { text-align:center; color:#7a6f5c; font-size:.8rem; padding:2rem; }
+table { border-collapse:collapse; width:100%; background:#fff; margin:.8rem 0 1.5rem; }
+th, td { border:1px solid var(--borde); padding:.4rem .6rem; text-align:left; vertical-align:top; }
+th { background:#efe6d2; }
+td.num { text-align:right; font-variant-numeric: tabular-nums; }
+form.linea { display:flex; flex-wrap:wrap; gap:.8rem; align-items:end; background:#fff; padding:1rem; border:1px solid var(--borde); border-radius:8px; }
+form.linea label, form.bloque label { display:flex; flex-direction:column; font-size:.85rem; gap:.2rem; }
+form.bloque { display:grid; gap:.8rem; max-width:520px; background:#fff; padding:1rem; border:1px solid var(--borde); border-radius:8px; }
+input, select, textarea, button { font:inherit; padding:.35rem .5rem; }
+button { background:var(--oro); color:#fff; border:0; border-radius:6px; cursor:pointer; padding:.45rem 1rem; }
+button.peligro { background:var(--ko); }
+pre, code { font-family: ui-monospace, Consolas, monospace; }
+pre { background:#1e1e1e; color:#e6e6e6; padding:1rem; border-radius:8px; overflow:auto; font-size:.85rem; }
+.aviso { padding:.6rem 1rem; border-radius:6px; border-left:5px solid; background:#fff; }
+.aviso.ok { border-color:var(--ok); } .aviso.error { border-color:var(--ko); } .aviso.info { border-color:var(--info); }
+.peligro-caja { border:2px dashed var(--ko); padding:1rem; border-radius:8px; background:#fff5f4; }
+.columnas { display:grid; grid-template-columns: 1fr 1fr; gap:1.5rem; }
+@media (max-width: 800px) { .columnas { grid-template-columns: 1fr; } }
+.traza li { font-family: ui-monospace, Consolas, monospace; font-size:.85rem; margin:.2rem 0; }
+.agotado { color:var(--ko); font-weight:600; }
